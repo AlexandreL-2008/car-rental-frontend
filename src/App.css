@@ -1,0 +1,237 @@
+/* Top Navigation Bar */
+header,
+nav,
+.navbar {
+  width: 100%;
+  max-width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #d8e0e9;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+header a,
+nav a {
+  color: #202b3c;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  background: transparent;
+  outline: none;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+header a:hover,
+nav a:hover {
+  background: #eaf2fa;
+  color: #164e83;
+  text-decoration: none;
+}
+
+header a:focus,
+nav a:focus {
+  background: transparent;
+  outline: none;
+}
+
+header a:focus-visible,
+nav a:focus-visible {
+  background: #eaf2fa;
+  color: #164e83;
+  outline: 2px solid #164e83;
+  outline-offset: 2px;
+}
+
+header a.active,
+nav a.active,
+header a[aria-current="page"],
+nav a[aria-current="page"] {
+  background: #eaf2fa;
+  color: #164e83;
+}
+
+/* Page Headings & Primary Action Link ("+ Add Car", "+ New Rental", etc.) */
+h1 {
+  margin: 0 0 12px;
+  font-size: 1.85rem;
+  color: #202b3c;
+}
+
+a[href*="/new"],
+.add-link {
+  display: inline-block;
+  margin-top: 14px;
+  margin-bottom: 16px;
+  margin-right: 10px;
+  padding: 8px 14px;
+  background: #164e83;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+a[href*="/new"]:hover,
+.add-link:hover {
+  background: #113d66;
+  text-decoration: none;
+}
+
+/* Forms, Labels, Inputs & Selects */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 960px;
+  background: #ffffff;
+  border: 1px solid #d8e0e9;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(32, 43, 60, 0.04);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #202b3c;
+}
+
+input,
+select {
+  width: 100%;
+  max-width: 100%;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 0.92rem;
+  color: #202b3c;
+  background: #ffffff;
+  border: 1px solid #d8e0e9;
+  border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #164e83;
+  box-shadow: 0 0 0 3px rgba(22, 78, 131, 0.12);
+}
+
+/* Cancel link & form submit buttons */
+a[href="/cars"],
+a[href="/customers"],
+a[href="/rentals"],
+a[href="/"],
+.cancel-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+form button[type="submit"],
+form button {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 9px 16px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* Dashboard Cards & Spacing */
+.card {
+  margin-bottom: 16px;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 1px solid #d8e0e9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(32, 43, 60, 0.04);
+}
+
+thead {
+  background: #f8fafc;
+  border-bottom: 1px solid #d8e0e9;
+}
+
+th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+  white-space: nowrap;
+}
+
+td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e6ecf2;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Status / Badge styling */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: #eaf2fa;
+  color: #164e83;
+}
+
+/* Actions Column: separate Details, Edit, and Delete cleanly */
+td:last-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+td:last-child a {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+td:last-child button {
+  padding: 6px 12px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  border-radius: 8px;
+  background: #c62828;
+  color: #ffffff;
+}
+
+td:last-child button:hover {
+  background: #a31d1d;
+}

@@ -1,0 +1,81 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+  background: #f2f5f8;
+  color: #202b3c;
+}
+
+a {
+  color: #164e83;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d8e0e9;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+input,
+button {
+  padding: 10px 12px;
+  font: inherit;
+  border-radius: 8px;
+}
+
+input {
+  border: 1px solid #d8e0e9;
+  width: 100%;
+}
+
+button {
+  border: 0;
+  background: #164e83;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #eaf2fa;
+  color: #164e83;
+  border: 1px solid #d8e0e9;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}
